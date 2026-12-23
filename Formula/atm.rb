@@ -1,26 +1,26 @@
 class Atm < Formula
   desc "Agentic Tmux Manager - monitor and control AI coding agents across local and remote tmux sessions"
   homepage "https://github.com/savagesmc/atm"
-  version "0.2.0"
+  version "0.2.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/savagesmc/atm/releases/download/v0.2.0/atm-v0.2.0-aarch64-apple-darwin.tar.gz"
-      sha256 "629467b09a23fb8c70d4bdfc574237a81914274f2ab35c327f6720f18f9ef842"
+      url "https://github.com/savagesmc/atm/releases/download/v0.2.1/atm-v0.2.1-aarch64-apple-darwin.tar.gz"
+      sha256 "feda8125f9220f1482cea26992ea95676a0e41d7fbbaf787ec0bba1c0da879a4"
     else
-      url "https://github.com/savagesmc/atm/releases/download/v0.2.0/atm-v0.2.0-x86_64-apple-darwin.tar.gz"
-      sha256 "9dab59b54b7d9b94043196a4c7d24b161a19851a0a402b8dee9a159478553827"
+      url "https://github.com/savagesmc/atm/releases/download/v0.2.1/atm-v0.2.1-x86_64-apple-darwin.tar.gz"
+      sha256 "e2665158cf0e0d3dc24d90b524bc338345d6d079086ec055a2300690d19351af"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/savagesmc/atm/releases/download/v0.2.0/atm-v0.2.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "79c642ad5a981dce6633aa9826c46db487909f636ff4b19f541212006f42c411"
+      url "https://github.com/savagesmc/atm/releases/download/v0.2.1/atm-v0.2.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "22760e859d18506e22e5ddcb256a71dbe3a4b364adf1b565ee283cca83504e6d"
     else
-      url "https://github.com/savagesmc/atm/releases/download/v0.2.0/atm-v0.2.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "63d60f6032ed87cbe7d5c856f7d5de49426c06fc913bcd40cfa357df90517355"
+      url "https://github.com/savagesmc/atm/releases/download/v0.2.1/atm-v0.2.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "c855f0ccad89156476a7e591303b752a7b3ef7c74000611828658aa23096a7b3"
     end
   end
 
